@@ -1,0 +1,17 @@
+{
+  "name": "onefeedapi-connectors",
+  "plugins": [
+    {
+      "name": "onefeedapi",
+      "source": {
+        "source": "local",
+        "path": "./plugins/onefeedapi"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
